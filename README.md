@@ -23,8 +23,6 @@ Avós	Lúcia	Avó paterna	Professora	Alfabetiza crianças e planeja aulas no ens
 Pais	Camila	Mãe	Enfermeira	Cuida de pacientes, aplica medicamentos e auxilia médicos.
 Pais	Marcos	Pai	Eletricista	Faz instalações e manutenções elétricas residenciais.
 Estudante	Augusto	Estudante	Estudante	Dedica-se aos estudos e explora áreas para o futuro profissional.
----
-
 ## 🔍 Sobre a Pesquisa
 
 No documento [`pesquisa.md`](https://github.com/elevateaugusto/portfolio/blob/main/pesquisa.md), foram analisadas **três profissões da árvore** (**Enfermeira**, **Professora** e **Motorista**) com base em fontes institucionais:
