@@ -1,5 +1,5 @@
 
-
+![Árvore das Profissões do Augusto](https://github.com/elevateaugusto/portfolio/blob/main/arvore%20(1).png)
 # 🌳 Árvore das Profissões — Augusto
 
 Projeto desenvolvido para mapear as profissões e trajetórias familiares ao longo de três gerações, analisando as influências profissionais e o impacto das transformações tecnológicas e da Inteligência Artificial no mercado de trabalho.
