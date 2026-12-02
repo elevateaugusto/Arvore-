@@ -1,4 +1,4 @@
-![Árvore das Profissões do Augusto](https://github.com/elevateaugusto/portfolio/blob/main/arvore%20(1).png)
+
 
 # 🌳 Árvore das Profissões — Augusto
 
