@@ -8,7 +8,7 @@ Projeto desenvolvido para mapear as profissões e trajetórias familiares ao lon
 
 ## 📂 Arquivos do Projeto
 
-* 🖼️ **[Imagem da Árvore (`arvore (1).png`)](https://github.com/elevateaugusto/portfolio/blob/main/arvore%20(1).png)**
+<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/ef8f5908-bd51-4a57-8437-89be24ac0af3" />
 * 📄 **[Pesquisa sobre Profissões e IA (`pesquisa.md`)](https://github.com/elevateaugusto/portfolio/blob/main/pesquisa.md)**
 
 ---
